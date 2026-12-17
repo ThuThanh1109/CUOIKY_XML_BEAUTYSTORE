@@ -1,0 +1,12 @@
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\Reports\BangDuLieu.xslt
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\Reports\DoanhThu.xslt
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\Reports\HoaDon.xslt
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\Reports\SanPham.xslt
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\Reports\SanPham.xsd
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\BeautyStore_XML.exe.config
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\BeautyStore_XML.exe
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\bin\Debug\BeautyStore_XML.pdb
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\obj\Debug\BeautyStore_XML.csproj.AssemblyReference.cache
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\obj\Debug\BeautyStore_XML.csproj.CoreCompileInputs.cache
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\obj\Debug\BeautyStore_XML.exe
+D:\HK126\TH_XML\BeautyStore_ThuThanh\BeautyStore_XML\obj\Debug\BeautyStore_XML.pdb

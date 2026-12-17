@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachSanPham>
+ <SanPham><MaSP>MP009</MaSP><TenSP>Kem dưỡng phục hồi</TenSP><DanhMuc>Chăm sóc da</DanhMuc><ThuongHieu>Pure Skin</ThuongHieu><DonGia>299000</DonGia><TonKho>12</TonKho><HanSuDung>2029-06-30</HanSuDung><HoatDong>true</HoatDong></SanPham>
+ <SanPham><MaSP>MP010</MaSP><TenSP>Mặt nạ dưỡng ẩm</TenSP><DanhMuc>Chăm sóc da</DanhMuc><ThuongHieu>Pure Skin</ThuongHieu><DonGia>49000</DonGia><TonKho>50</TonKho><HanSuDung>2029-05-31</HanSuDung><HoatDong>true</HoatDong></SanPham>
+</DanhSachSanPham>

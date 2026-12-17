@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="15.0">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')"/>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4A667C70-B238-4F45-B593-5F97D58A73F1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BeautyStore_XML</RootNamespace>
+    <AssemblyName>BeautyStore_XML</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/>
+    <Reference Include="System.Core"/>
+    <Reference Include="System.Data"/>
+    <Reference Include="System.Configuration"/>
+    <Reference Include="System.Drawing"/>
+    <Reference Include="System.Windows.Forms"/>
+    <Reference Include="System.Xml"/>
+    <Reference Include="System.Xml.Linq"/>
+    <Reference Include="System.Data.DataSetExtensions"/>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs"/>
+    <Compile Include="Controls\Ui.cs"/>
+    <Compile Include="Data\Db.cs"/>
+    <Compile Include="Forms\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RevenueChart.cs"/>
+    <Compile Include="Forms\XmlProductDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\AccountsPage.cs"/>
+    <Compile Include="Pages\BrandsPage.cs"/>
+    <Compile Include="Pages\CatalogPage.cs"/>
+    <Compile Include="Pages\CategoriesPage.cs"/>
+    <Compile Include="Pages\CustomersPage.cs"/>
+    <Compile Include="Pages\DashboardPage.cs"/>
+    <Compile Include="Pages\InvoicesPage.cs"/>
+    <Compile Include="Pages\ProductsPage.cs"/>
+    <Compile Include="Pages\ProfilePage.cs"/>
+    <Compile Include="Pages\SalesPage.cs"/>
+    <Compile Include="Pages\StatisticsPage.cs"/>
+    <Compile Include="Pages\StorePage.cs"/>
+    <Compile Include="Pages\XmlPage.cs"/>
+    <Compile Include="Services\CheckoutService.cs"/>
+    <Compile Include="Services\ProductImporter.cs"/>
+    <Compile Include="Services\ProductXmlStore.cs"/>
+    <Compile Include="Services\TableReport.cs"/>
+    <Compile Include="Services\XmlService.cs"/>
+    <None Include="App.config"/>
+    <Content Include="Reports\*.xslt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Reports\*.xsd">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

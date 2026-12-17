@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HoaDon>
+  <MaHD>12</MaHD>
+  <NgayLap>2026-11-25 23:42:56</NgayLap>
+  <NhanVien>Nhân viên bán hàng</NhanVien>
+  <KhachHang>Nguyễn Tú Anh</KhachHang>
+  <TongTien>1821000</TongTien>
+  <ChiTiet>
+    <Dong>
+      <MaSP>DEMO008</MaSP>
+      <TenSP>Phấn má Hồng đào</TenSP>
+      <SoLuong>3</SoLuong>
+      <DonGia>327000</DonGia>
+      <ThanhTien>981000</ThanhTien>
+    </Dong>
+    <Dong>
+      <MaSP>DEMO011</MaSP>
+      <TenSP>Bảng phấn mắt Nude</TenSP>
+      <SoLuong>2</SoLuong>
+      <DonGia>420000</DonGia>
+      <ThanhTien>840000</ThanhTien>
+    </Dong>
+  </ChiTiet>
+</HoaDon>
